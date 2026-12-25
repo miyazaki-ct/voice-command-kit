@@ -1,0 +1,36 @@
+{
+  "name": "@austinmywork/voice-command-kit",
+  "version": "0.1.0",
+  "description": "Framework-independent typed voice commands with pluggable speech providers.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+      "require": { "types": "./dist/index.d.cts", "default": "./dist/index.cjs" }
+    },
+    "./web-speech": {
+      "import": { "types": "./dist/web-speech.d.ts", "default": "./dist/web-speech.js" },
+      "require": { "types": "./dist/web-speech.d.cts", "default": "./dist/web-speech.cjs" }
+    }
+  },
+  "files": ["dist"],
+  "sideEffects": false,
+  "license": "MIT",
+  "author": "Austin Wu",
+  "publishConfig": { "access": "public" },
+  "keywords": ["speech-recognition", "voice-commands", "typescript", "web-speech-api", "accessibility"],
+  "scripts": {
+    "build": "tsup src/index.ts src/web-speech.ts --format esm,cjs --dts --clean",
+    "dev": "tsup src/index.ts src/web-speech.ts --format esm,cjs --dts --watch",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "tsup": "^8.5.1",
+    "vitest": "^5.1.2"
+  }
+}

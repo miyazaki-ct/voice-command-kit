@@ -1,0 +1,19 @@
+{
+  "name": "@austinmywork/voice-command-kit-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@austinmywork/voice-command-kit": "*",
+    "@austinmywork/voice-command-kit-react": "*",
+    "@austinmywork/voice-command-kit-ui": "*",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  }
+}

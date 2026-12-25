@@ -1,0 +1,14 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "dist",
+    "types": ["node"],
+    "baseUrl": ".",
+    "paths": {
+      "@austinmywork/voice-command-kit": ["../core/src/index.ts"],
+      "@austinmywork/voice-command-kit/web-speech": ["../core/src/web-speech.ts"]
+    }
+  },
+  "include": ["src"],
+  "exclude": ["dist", "node_modules", "test"]
+}

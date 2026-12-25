@@ -1,0 +1,34 @@
+{
+  "name": "@austinmywork/voice-command-kit-ui",
+  "version": "0.1.0",
+  "description": "Accessible React microphone controls for voice-command-kit.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+      "require": { "types": "./dist/index.d.cts", "default": "./dist/index.cjs" }
+    }
+  },
+  "files": ["dist"],
+  "sideEffects": false,
+  "license": "MIT",
+  "author": "Austin Wu",
+  "publishConfig": { "access": "public" },
+  "keywords": ["react", "speech-recognition", "voice-commands", "accessibility"],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean --external react --external @austinmywork/voice-command-kit",
+    "dev": "tsup src/index.ts --format esm,cjs --dts --watch --external react --external @austinmywork/voice-command-kit",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@austinmywork/voice-command-kit": ">=0.1.0",
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "react": "^19.0.0"
+  }
+}

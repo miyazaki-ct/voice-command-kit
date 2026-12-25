@@ -1,0 +1,16 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "dist",
+    "types": ["vite/client"],
+    "baseUrl": ".",
+    "paths": {
+      "@austinmywork/voice-command-kit": ["../../packages/core/src/index.ts"],
+      "@austinmywork/voice-command-kit/web-speech": ["../../packages/core/src/web-speech.ts"],
+      "@austinmywork/voice-command-kit-react": ["../../packages/react/src/index.ts"],
+      "@austinmywork/voice-command-kit-ui": ["../../packages/ui/src/index.ts"]
+    }
+  },
+  "include": ["src"],
+  "exclude": ["dist", "node_modules"]
+}

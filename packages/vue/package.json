@@ -1,0 +1,39 @@
+{
+  "name": "@austinmywork/voice-command-kit-vue",
+  "version": "0.1.0",
+  "description": "Vue 3 composables for voice-command-kit.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+      "require": { "types": "./dist/index.d.cts", "default": "./dist/index.cjs" }
+    }
+  },
+  "files": ["dist"],
+  "sideEffects": false,
+  "license": "MIT",
+  "author": "Austin Wu",
+  "publishConfig": { "access": "public" },
+  "keywords": ["vue", "speech-recognition", "voice-commands", "typescript"],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean --external vue",
+    "dev": "tsup src/index.ts --format esm,cjs --dts --watch --external vue",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@austinmywork/voice-command-kit": ">=0.1.0",
+    "vue": ">=3"
+  },
+  "devDependencies": {
+    "@vue/server-renderer": "^3.5.0",
+    "@types/node": "^22.10.0",
+    "typescript": "^5.9.3",
+    "tsup": "^8.5.1",
+    "vitest": "^5.1.2",
+    "vue": "^3.5.0"
+  }
+}
