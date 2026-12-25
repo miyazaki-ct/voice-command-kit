@@ -31,7 +31,7 @@
 - 2026-12-25 19:09 — `npm audit --omit=dev` found 0 vulnerabilities.
 - 2026-12-25 19:09 — Package dry runs confirmed all three publishable packages contain only `dist` and metadata.
 
-- 2026-12-25 19:24 — Security audit passed: no secrets, old scope references, internal paths, dynamic execution, or project lifecycle scripts; Vitest upgraded to 5.1.2 and esbuild to 0.28.2; full audit reports 0 vulnerabilities.\n\n## Next
+- 2026-12-25 19:24 — Security audit passed: no secrets, old scope references, internal paths, dynamic execution, or project lifecycle scripts; Vitest upgraded to 5.1.2 and esbuild to 0.28.2; full audit reports 0 vulnerabilities.\n\n- 2026-12-25 19:27 — CI clean-checkout failure fixed by aliasing Vue tests to core source; full test, typecheck, build, E2E, and audit pass without prebuilt dist.\n\n## Next
 
 - Add an optional local speech provider adapter with an explicit privacy contract.
 - Add a Svelte adapter after the Vue path is stable.
