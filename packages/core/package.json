@@ -19,7 +19,7 @@
   "files": ["dist"],
   "sideEffects": false,
   "license": "MIT",
-  "author": "Austin Wu",
+  "author": "Miyazaki",
   "publishConfig": { "access": "public" },
   "keywords": ["speech-recognition", "voice-commands", "typescript", "web-speech-api", "accessibility"],
   "scripts": {

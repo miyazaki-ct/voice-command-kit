@@ -15,7 +15,7 @@
   "files": ["dist"],
   "sideEffects": false,
   "license": "MIT",
-  "author": "Austin Wu",
+  "author": "Miyazaki",
   "publishConfig": { "access": "public" },
   "keywords": ["vue", "speech-recognition", "voice-commands", "typescript"],
   "scripts": {

@@ -204,4 +204,4 @@ npm run test:e2e
 
 ## License
 
-MIT © Austin Wu
+MIT © Miyazaki
