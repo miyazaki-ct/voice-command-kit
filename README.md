@@ -1,5 +1,12 @@
 # Voice Command Kit
 
+[![CI](https://github.com/miyazaki-ct/voice-command-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/miyazaki-ct/voice-command-kit/actions/workflows/ci.yml)
+[![Node.js](https://img.shields.io/badge/node-22%2B-339933.svg)](https://nodejs.org/)
+[![TypeScript](https://img.shields.io/badge/typescript-5%2B-3178c6.svg)](https://www.typescriptlang.org/)
+[![React](https://img.shields.io/badge/react-19-61dafb.svg)](https://react.dev/)
+[![Vue](https://img.shields.io/badge/vue-3-42b883.svg)](https://vuejs.org/)
+[![License: MIT](https://img.shields.io/badge/code%20license-MIT-green.svg)](LICENSE)
+
 **Typed, privacy-aware voice commands for modern web applications.**
 
 Voice Command Kit is a TypeScript monorepo that turns recognized speech into explicit application commands. It separates command matching, speech providers, framework bindings, and UI so the same command registry can run in a browser, in tests, or behind a custom local or cloud provider.
